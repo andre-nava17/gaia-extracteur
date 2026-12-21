@@ -1011,7 +1011,7 @@ async function _runTdB(){
   });
 
   // ── Override FPA : missions spécifiques (valeurs forcées, affichage bleu
-    var _FPA_OVERRIDES={'COL0025A':510,'BEN0420A':704,'BEN0421A':872,'BEN0424A':900,'BEN0427A':1808,'BEN0428A':1354,'BEN0429A':1017,'BEN0430A':1585,'BEN0435A':1017,'BEN0436A':1038,'BEN0437A':711,'BEN0440A':981,'BEN0441A':943,'EGY0374A':745,'EGY0375A':745,'EGY0376A':745,'CAM1290A':1750};  missionsP.concat(projets).concat(allF5).forEach(function(m){
+    var _FPA_OVERRIDES={'COL0025A':510,'BEN0420A':704,'BEN0421A':872,'BEN0424A':900,'BEN0427A':1808,'BEN0428A':1354,'BEN0429A':1017,'BEN0430A':1585,'BEN0435A':1017,'BEN0436A':1038,'BEN0437A':711,'BEN0440A':981,'BEN0441A':943,'EGY0374A':745,'EGY0375A':745,'EGY0376A':745,'CAM1290A':1750,'EGYP0378A':1500, 'EGYP0382A' :1500};  missionsP.concat(projets).concat(allF5).forEach(function(m){
     var fp=_FPA_OVERRIDES[_firstPart(m)];
     if(fp!==undefined){fpas[m.nIdMission]=fp;m._fpaOverride=true;}
   });
